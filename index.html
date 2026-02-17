@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aryaavartta Dash | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for icons, might need a real kit or SVGs -->
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-section">
+                <div class="profile-img-placeholder">AD</div>
+                <h1>Aryaavartta Dash</h1>
+                <p class="role">CSE Student (AI & ML)</p>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-tab="overview">
+                    <span>Overview</span>
+                </a>
+                <a href="#" class="nav-item" data-tab="projects">
+                    <span>Projects</span>
+                </a>
+                <a href="#" class="nav-item" data-tab="skills">
+                    <span>Skills</span>
+                </a>
+                <a href="#" class="nav-item" data-tab="contact">
+                    <span>Contact</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p><i class="fas fa-map-marker-alt"></i> Odisha, India</p>
+                <div class="social-links">
+                    <a href="https://github.com/aryaavarttadash" target="_blank">GitHub</a>
+                    <a href="#" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-bar">
+                <div class="date-display" id="dateDisplay"></div>
+                <div class="status-indicator">
+                    <span class="status-dot"></span> Available for Opportunities
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="content-grid" id="overview">
+                <!-- Welcome Card -->
+                <div class="card welcome-card">
+                    <h2>Hello, I'm Aryaavartta.</h2>
+                    <p>I am a B.Tech Computer Science student specializing in AI & ML at NIST University. I'm passionate
+                        about full-stack development and solving problems.</p>
+                </div>
+
+                <!-- Education Card -->
+                <div class="card education-card">
+                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <ul class="timeline">
+                        <li>
+                            <span class="year">2024 - Present</span>
+                            <strong>NIST University</strong>
+                            <p>B.Tech in CSE (AI & ML)</p>
+                        </li>
+                        <li>
+                            <span class="year">2022 - 2024</span>
+                            <strong>De Paul School</strong>
+                            <p>Higher Secondary</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Latest Project Preview -->
+                <div class="card project-preview-card">
+                    <h3>Latest Project</h3>
+                    <div class="project-mini">
+                        <h4>Student Management System</h4>
+                        <p>Java-based system to manage student records efficiently using OOP and database handling.</p>
+                        <span class="tag">Java</span> <span class="tag">SQL</span>
+                    </div>
+                </div>
+
+                <!-- Stats/Achievement -->
+                <div class="card achievement-card">
+                    <h3>Highlights</h3>
+                    <div class="achievement-item">
+                        <strong>1st Prize</strong>
+                        <p>College Solo Singing Competition</p>
+                    </div>
+                    <div class="achievement-item">
+                        <strong>Vocalist</strong>
+                        <p>Musical Society, NIST University</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hidden Sections (swapped via JS for dashboard feel) -->
+            <div class="content-grid hidden" id="projects">
+                <div class="card full-width">
+                    <h2>Projects</h2>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <h3>Student Management System (2025)</h3>
+                            <p>A comprehensive system to handle student data operations like adding, updating, deleting,
+                                and viewing records.</p>
+                            <div class="tech-stack">
+                                <span>Java</span> <span>Database</span> <span>OOP</span>
+                            </div>
+                        </div>
+                        <!-- Placeholder for more -->
+                        <div class="project-item">
+                            <h3>Portfolio Website</h3>
+                            <p>This minimalist dashboard website built with Flexbox.</p>
+                            <div class="tech-stack">
+                                <span>HTML</span> <span>CSS</span> <span>JS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-grid hidden" id="skills">
+                <div class="card full-width">
+                    <h2>Technical Skills</h2>
+                    <div class="skills-container">
+                        <div class="skill-category">
+                            <h3>Languages</h3>
+                            <div class="tags">
+                                <span>C</span> <span>C++</span> <span>Java</span> <span>Python</span> <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Tools</h3>
+                            <div class="tags">
+                                <span>GitHub</span> <span>Dev C++</span> <span>Canva</span> <span>VS Code</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Soft Skills</h3>
+                            <div class="tags">
+                                <span>Problem Solving</span> <span>Communication</span> <span>Team Work</span>
+                                <span>Time Management</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-grid hidden" id="contact">
+                <div class="card contact-card">
+                    <h2>Get in Touch</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email</strong>
+                            <a href="mailto:aryaavarttadash@gmail.com">aryaavarttadash@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone</strong>
+                            <a href="tel:+917609993031">+91 7609993031</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Location</strong>
+                            <p>Basudev Nagar, Berhampur, Ganjam, Odisha</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+    <!-- Chat Widget -->
+    <div class="chat-widget">
+        <button id="chatToggle" class="chat-toggle-btn">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+        <div class="chat-window hidden" id="chatWindow">
+            <div class="chat-header">
+                <h3>Ask AI Assistant</h3>
+                <button id="closeChat"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="message bot-message">
+                    Hi! I'm Aryaavartta's AI assistant. Ask me anything about his projects, skills, or experience!
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Type a message...">
+                <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
